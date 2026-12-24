@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puflo – Gizlilik</title>
+<style>
+  :root { --bg:#fdf3e7; --ink:#3d2f26; --muted:#7a6a5e; --accent:#8a63d2; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#211a16; --ink:#f3e7da; --muted:#b9a898; --accent:#c3a8f5; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:34px; margin:0 0 4px; color:var(--accent); }
+  .sub { color:var(--muted); margin-bottom:28px; }
+  h2 { font-size:20px; margin:30px 0 8px; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid color-mix(in srgb, var(--ink) 18%, transparent); margin:44px 0; }
+  li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Puflo</h1>
+  <div class="sub">Gizlilik · Son güncelleme: 24 Aralık 2026</div>
+
+  <p>Puflo bir sanal evcil hayvan uygulamasıdır. Hesap açmazsın, giriş yapmazsın. Reklam, izleme ve analiz aracı yoktur. Bu sayfa uygulamanın hangi bilgiyi nerede tuttuğunu anlatır.</p>
+
+  <h2>Telefonunda kalanlar</h2>
+  <p>Evcil hayvanların, odan, kalpler, anı defteri ve fotoğrafları, ona söylediklerinden rafta kalan şeyler, öğrettiğin numaralar ve ihtiyaçları yalnızca telefonunda saklanır. Uygulamayı silersen bunlar da silinir.</p>
+
+  <h2>Mikrofon ve konuşma</h2>
+  <p>Puflo ile konuştuğunda sesin yazıya çevrilir. Telefonun bunu kendi içinde yapabiliyorsa ses telefonundan çıkmaz. Yapamıyorsa yazıya çevirme işi Apple'ın konuşma tanıma servisinde yapılır; bu durumda ses Apple'a gider ve Apple'ın gizlilik kuralları geçerlidir. Biz sesini hiçbir zaman almayız ve saklamayız. Mikrofona izin vermezsen yazarak konuşabilirsin.</p>
+
+  <h2>Daha akıllı cevaplar (isteğe bağlı)</h2>
+  <p>Uygulama bir kez sorar: cevaplar telefonda mı kalsın, sunucuya mı gitsin. "Gönderilsin" dersen söylediklerinin <strong>metni</strong> (ses değil), evcil hayvanının adı ve huyu ile son birkaç cümle sunucumuza, oradan da cevabı üretmesi için Anthropic'in Claude modeline gider. Bu işlem Türkiye dışındaki sunucularda yapılır. Sunucumuz bu metinleri saklamaz; yalnızca kötüye kullanımı önlemek için sayaç tutar (cihazın anonim bir anahtarı, günlük istek sayısı, tuzlanmış ve geri çevrilemeyen bir IP özeti). "Telefonumda kalsın" dersen hiçbir şey gönderilmez ve uygulama çalışmaya devam eder. Seçimini çekmeceden istediğin zaman değiştirebilirsin.</p>
+
+  <h2>Arkadaşlar (isteğe bağlı)</h2>
+  <p>Bir arkadaş eklersen ya da kodunu paylaşırsan, sunucumuzda senin için rastgele, anonim bir kimlik oluşturulur. Orada şunlar tutulur:</p>
+  <ul>
+    <li>evcil hayvanlarının adı, görünüşü ve büyüklüğü,</li>
+    <li>arkadaşlıkların ve arkadaşlık puanı,</li>
+    <li>ziyaretler ve ziyarette ne yapıldığı (beslendi, oynandı gibi türler ve sayılar),</li>
+    <li>gönderilen hediyeler (hangi eşya olduğu; yazı içermez).</li>
+  </ul>
+  <p>Adın, rehberin, konumun ve yazdıkların tutulmaz; arkadaşlar arasında serbest yazı gönderilemez. Arkadaşların yalnızca evcil hayvanının adını ve görünüşünü görür. Kimse aranıp bulunamaz; yalnızca kodla eklenir. Biten ziyaretler ve açılan hediyeler 30 gün sonra, 400 gün hiç kullanılmayan kimlikler ise bütün verileriyle birlikte silinir. Uygulamada "Arkadaş ekle" sayfasındaki <strong>Arkadaşlık verilerimi sil</strong> ile her şeyi hemen silebilirsin; bir arkadaşı çıkarabilir ya da engelleyebilirsin.</p>
+
+  <h2>Kamera ve fotoğraflar</h2>
+  <p>Kamera, fotoğrafını çektiğin bir hayvana benzeyen evcil hayvan yaratmak ve kamera şakası için kullanılır. Görüntüler telefonunda işlenir ve telefonundan çıkmaz. Bir fotoğrafı ya da videoyu yalnızca sen paylaşırsan paylaşılır.</p>
+
+  <h2>Takvim, anımsatıcılar ve alarm</h2>
+  <p>İzin verirsen Puflo gününü özetlemek için takvimini okur, onayladığın hatırlatmaları Anımsatıcılar'a yazar ve onayladığın alarmı kurar. Bunların hepsi telefonunda olur.</p>
+
+  <h2>Bildirimler</h2>
+  <p>"Haber versin"i açarsan Puflo acıktığında ya da tuvaleti geldiğinde bildirim gönderir. Bu bildirimler telefonun kendi içinde planlanır; sunucu kullanılmaz.</p>
+
+  <h2>Apple Watch</h2>
+  <p>Saat uygulaması, izin verirsen adımlarını ve nabzını okur; Sağlık'a hiçbir şey yazmaz. Bu bilgiler saatinden ve telefonundan çıkmaz.</p>
+
+  <h2>Çocuklar</h2>
+  <p>Puflo çocuklardan bilerek kişisel bilgi toplamaz. Uygulamada reklam, satın alma ve yabancılarla iletişim yoktur.</p>
+
+  <h2>İletişim</h2>
+  <p>Sorun ya da silme isteğin için: <a href="mailto:likyalabs@gmail.com">likyalabs@gmail.com</a></p>
+
+  <hr>
+
+  <h1 lang="en">Puflo</h1>
+  <div class="sub" lang="en">Privacy · Last updated: 24 December 2026</div>
+  <div lang="en">
+  <p>Puflo is a virtual pet app. There is no account and no sign-in, and no advertising, tracking or analytics.</p>
+  <h2>What stays on your phone</h2>
+  <p>Your pets, your room, hearts, the memory book and its photos, the things kept from what you said, tricks and needs are stored only on your device. Deleting the app deletes them.</p>
+  <h2>Microphone and speech</h2>
+  <p>When you talk to Puflo, your voice is turned into text. If your phone can do this on the device, the audio never leaves it. If it cannot, transcription is done by Apple's speech recognition service; the audio then goes to Apple under Apple's privacy terms. We never receive or store your voice. You can type instead.</p>
+  <h2>Smarter answers (optional)</h2>
+  <p>The app asks once whether answers should stay on the phone or come from our server. If you choose the server, the <strong>text</strong> of what you say (never audio), your pet's name and nature and the last few lines go to our server and from there to Anthropic's Claude model to write the reply, on servers outside Türkiye. Our server does not keep these texts; it keeps only abuse counters (an anonymous device key, daily request counts, a salted, irreversible IP digest). You can change the choice in the drawer at any time.</p>
+  <h2>Friends (optional)</h2>
+  <p>If you add a friend or share your code, a random anonymous identity is created for you on our server. It holds your pets' names, looks and growth, your friendships and their score, visits and what happened in them (kinds and counts), and gifts (which object; no text). No personal name, contacts, location or free text is stored or exchanged. Friends see only your pet's name and look, and can only be added by code. Ended visits and opened gifts are deleted after 30 days; identities unused for 400 days are deleted with all their data. "Arkadaşlık verilerimi sil" in the app deletes everything at once.</p>
+  <h2>Camera, calendar, reminders, alarms, notifications, Apple Watch</h2>
+  <p>Camera images are processed on the device and shared only if you share them. Calendar, reminders and alarms are read or written on the device only, with your permission. Notifications are scheduled locally. The watch app reads steps and heart rate with your permission, writes nothing to Health, and this data stays on your devices.</p>
+  <h2>Children</h2>
+  <p>Puflo does not knowingly collect personal information from children. There are no ads, purchases or contact with strangers.</p>
+  <h2>Contact</h2>
+  <p><a href="mailto:likyalabs@gmail.com">likyalabs@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>
