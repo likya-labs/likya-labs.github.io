@@ -64,7 +64,7 @@
   <p>Kulüp, Apple üzerinden ödenen, kendiliğinden yenilenen bir aboneliktir (aylık ya da yıllık). Ödeme bilgilerini hiç görmeyiz. Sunucumuz, dükkândaki anonim kimliğine bağlı olarak yalnızca aboneliğin hangi ürün olduğunu, bitiş tarihini, yenilenip yenilenmeyeceğini ve Apple'ın işlem numarasını tutar; böylece üyelik başka telefonda geri yüklenebilir. Üyelerin konuşmalarında Puflo'nun hatırladıkları yine yalnızca telefonda kalır; cevap için gönderilen birkaç satır sunucuda saklanmaz. Aboneliği Ayarlar'dan Apple Hesabı > Abonelikler bölümünde istediğin zaman iptal edebilirsin. Kullanım Koşulları: Apple'ın standart lisans sözleşmesi (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).</p>
 
   <h2>Çıkartmalar</h2>
-  <p>Puflo, dostlarını telefonunda çıkartma olarak çizer. Çıkartmalar telefonunda durur ve Mesajlar'da Puflo'nun çıkartma eklentisiyle gösterilir; bize hiçbir şey gönderilmez. Bir çıkartma yolladığında onu Mesajlar taşır ve Apple'ın koşulları geçerli olur.</p>
+  <p>Puflo, dostlarını telefonunda çıkartma olarak çizer. Çıkartmalar telefonunda durur ve Mesajlar'da Puflo'nun çıkartma eklentisiyle gösterilir; bize hiçbir şey gönderilmez. Bir çıkartma yolladığında onu Mesajlar taşır ve Apple'ın koşulları geçerli olur. “WhatsApp'a ekle”ye dokunursan çıkartma resimleri telefonunda WhatsApp'a aktarılır; bundan sonrası WhatsApp'ın koşullarına bağlıdır. Aktarım panodan geçer: o sırada kopyalamış olduğun şeyin yerini kısa bir süre çıkartma paketi alır.</p>
 
   <h2>Kullanım sayımları</h2>
   <p>Puflo, uygulamanın nasıl kullanıldığını anlamak için kendi sunucumuza kimliksiz sayımlar gönderir. Uygulamanın içinde üçüncü taraf analiz aracı, reklam kimliği (IDFA) ya da takip yoktur; bu yüzden izin sorusu da çıkmaz. (Satın alma kayıtlarının RevenueCat'e iletilmesi yukarıda, “Dükkân ve satın almalar” başlığında anlatılıyor.) Gönderilen şunlardır:</p>
@@ -75,6 +75,9 @@
   <h2>Çocuklar</h2>
   <p>Puflo çocuklardan bilerek kişisel bilgi toplamaz. Uygulamada reklam ve yabancılarla iletişim yoktur. Satın almalar yalnızca Apple üzerinden ve senin onayınla yapılır; Ekran Süresi'nden kapatılabilir.</p>
   <p>Yasanın istediği yerlerde (örneğin ABD'nin Kaliforniya eyaleti) Puflo, Apple'dan kullanıcının yaş aralığını ister. Doğum tarihi gelmez, yalnızca aralık gelir. Bu bilgi telefonda kalır, hiçbir yere gönderilmez. Kullanıcı 13 yaşından küçükse sunucudan cevap kapanır ve Puflo yalnızca telefonun kendi modeliyle konuşur. Uzaktaki arkadaşlar, davet kodları ve arkadaş bildirimleri de kapanır, sunucudaki bildirim anahtarı silinir.</p>
+
+  <h2>Açık kaynak</h2>
+  <p>Puflo, WhatsApp çıkartmalarını hazırlamak için Google'ın libwebp kitaplığını kullanır. Lisans metni sayfanın sonundadır.</p>
 
   <h2>İletişim</h2>
   <p>Sorun ya da silme isteğin için: <a href="mailto:likyalabs@gmail.com">likyalabs@gmail.com</a></p>
@@ -101,7 +104,7 @@
   <h2>Puflo Club (subscription)</h2>
   <p>The Club is an auto-renewing subscription (monthly or yearly) paid through Apple; we never see payment details. Our server keeps, on your anonymous shop identity, only which subscription it is, when it ends, whether it renews and Apple's transaction id, so a membership can be restored on another phone. What Puflo remembers for members stays on the phone; the few lines sent for a reply are not stored. Cancel anytime in Settings > Apple Account > Subscriptions. Terms of Use: Apple's standard licence agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).</p>
   <h2>Stickers</h2>
-  <p>Puflo draws your pets as stickers on your phone. They stay on your phone and are shown in Messages by Puflo's sticker extension; nothing is sent to us. When you send a sticker, Messages carries it, under Apple's terms.</p>
+  <p>Puflo draws your pets as stickers on your phone. They stay on your phone and are shown in Messages by Puflo's sticker extension; nothing is sent to us. When you send a sticker, Messages carries it, under Apple's terms. If you tap “Add to WhatsApp”, the sticker pictures are handed to WhatsApp on your phone and WhatsApp's own terms apply from there. The hand-off goes through the clipboard: whatever you had copied is replaced by the sticker pack for a short while.</p>
 
   <h2>Usage counts</h2>
   <p>Puflo sends anonymous counts to our own server so we can understand how the app is used. The app contains no third-party analytics tool, no advertising identifier (IDFA) and no tracking, so there is no permission prompt either. (Passing purchase records to RevenueCat is described above, under “Shop and purchases”.) What is sent:</p>
@@ -111,6 +114,38 @@
   <h2>Children</h2>
   <p>Puflo does not knowingly collect personal information from children. There are no ads and no contact with strangers. Purchases go through Apple only and need your confirmation; they can be turned off in Screen Time.</p>
   <p>Where the law asks for it (for example in California), Puflo asks Apple for the user's age range. No birth date is shared, only the range, and it stays on the phone and is never sent anywhere. If the user is under 13, answers from our server are turned off and Puflo talks using the phone's own model only. Friends from far away, invite codes and friend notifications are turned off too, and the notification token on our server is deleted.</p>
+  <h2>Open source</h2>
+  <p>Puflo uses Google's libwebp library to prepare stickers for WhatsApp, under this licence:</p>
+  <pre style="white-space:pre-wrap;font-size:12px;opacity:.75">Copyright (c) 2010, Google Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+
+  * Neither the name of Google nor the names of its contributors may
+    be used to endorse or promote products derived from this software
+    without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+
   <h2>Contact</h2>
   <p><a href="mailto:likyalabs@gmail.com">likyalabs@gmail.com</a></p>
   </div>
